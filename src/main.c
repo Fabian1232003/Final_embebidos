@@ -64,8 +64,25 @@
 
 
 
-void app_main() {
+void app_main(){
 
     while(1){
+    }
         
 }
+
+
+
+
+
+
+
+
+
+// git init
+// git add .
+// git commit -m "Entrega examen"
+// git branch -M main
+// git remote remove origin 2> /dev/null
+// git remote add origin https://github.com/Fabian1232003/Final_embebidos.git
+// git push -u origin main --force
